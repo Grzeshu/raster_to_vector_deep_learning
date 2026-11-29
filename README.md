@@ -1,0 +1,2 @@
+# raster_to_vector_deep_learning
+Praca Magisterska

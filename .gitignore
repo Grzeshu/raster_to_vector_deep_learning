@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Dane treningowe
+data/raw/*
+data/processed/*
+
+# Modele
+*.pth
+*.pt
+*.ckpt
+
+# Wyniki eksperymentów
+outputs/*
+!outputs/.gitkeep
+
+# Google Colab
+.ipynb_checkpoints/
